@@ -33,8 +33,8 @@
 |-----------------|------------|-------------------------|
 |`id`             |bigint      |not null, primary key    |    
 |`status`         |string      |not null                 |
-|`user_id         |bigint      |not null, indexed, foreign key| 
-|`event_id        |bigint      |not null, indexed, foreign key| 
+|`user_id`        |bigint      |not null, indexed, foreign key| 
+|`event_id`       |bigint      |not null, indexed, foreign key| 
 |`created_at`     |datetime    |not null                 | 
 |`updated_at`     |datetime    |not null                 | 
 
