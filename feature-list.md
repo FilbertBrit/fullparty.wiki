@@ -25,3 +25,5 @@ FullParty, a Partiful clone, is a social media application that gives users a pl
 - Logged in users can view mutuals, people who have attended an mutual event 
 
 ## 7. Production README (1 day)
+
+## 8. Bonus (TBD)
