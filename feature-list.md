@@ -25,12 +25,12 @@ FullParty, a Partiful clone, is a social media application that gives users a pl
 - Users have a private dashboard of all events they have rsvp for
 - Users have a public profile with stickers of achievements and links to other socials
 
-## 7. Search Mutuals (1 day)
+### 7. Search Mutuals (1 day)
 - Logged in users can view mutuals, people who have attended an mutual event 
 
-## 8. Production README (1 day)
+### 8. Production README (1 day)
 
-## 9. Bonus "Emoji Reaction" (1 day)
+### 9. Bonus "Emoji Reaction" (1 day)
 - Users can react to events and/or comments 
 
-## 10. Bonus (TBD)
+### 10. Bonus (TBD)
