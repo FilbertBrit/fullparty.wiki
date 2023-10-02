@@ -1,0 +1,15 @@
+- `/`
+  - `Splash`
+- `/login`
+  - `SessionForm`
+- `/users/:userId`
+  - `ProfileComponent`
+- `/events`
+  - `EventIndex`
+- `/events/:eventId`
+  - `EventShow`
+- `/create`
+  - `/events/new`
+  - `EventForm`
+- `/events/:eventId/edit`
+  - `EventForm`
