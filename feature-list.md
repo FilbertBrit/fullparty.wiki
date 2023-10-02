@@ -21,12 +21,12 @@ FullParty, a Partiful clone, is a social media application that gives users a pl
 - Logged in users can comment on events users RSVP to
 - Comment state is displayed under event
 
-### 5. Dashboard and Profile (1 day)
+### 7. Browse Mutuals (1 day)
+- Logged in users can view mutuals, people who have attended an mutual event 
+
+### 6. Dashboard and Profile (1 day)
 - Users have a private dashboard of all events they have rsvp for
 - Users have a public profile with stickers of achievements and links to other socials
-
-### 6. Search Mutuals (1 day)
-- Logged in users can view mutuals, people who have attended an mutual event 
 
 ### 7. Production README (1 day)
 
