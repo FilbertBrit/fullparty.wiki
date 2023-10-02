@@ -54,7 +54,7 @@
   },
   errors: {
     login: ["Pin is incorrect"],
-    eventForm: ["date is invalid, cannot be in the past."],
+    eventForm: ["date is invalid, date cannot be in the past."],
   },
   session: { currentUserId: 25 }
 }
