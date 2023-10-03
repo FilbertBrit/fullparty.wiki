@@ -6,7 +6,6 @@
 ## API Endpoints
 
 ### `users`
-- `GET /api/users` - returns the user information of displayed events
 - `POST /api/users` - sign up
 
 ### `session`
