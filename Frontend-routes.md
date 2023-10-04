@@ -4,6 +4,7 @@
   - `SessionForm`
 - `/users/:userId`
   - `ProfileComponent`
+  - `UserEditFrom`
 - `/events`
   - `EventIndex`
 - `/events/:eventId`
@@ -12,4 +13,4 @@
   - `/events/new`
   - `EventForm`
 - `/events/:eventId/edit`
-  - `EventForm`
+  - `EventEditForm`
