@@ -6,9 +6,6 @@
 
 - `/users/:userId`
   - `ProfileComponent`
-   -`SocialsComponent`
-   -`AchievementsComponent`
-   -`EventsComponent`
   - `UserEditFrom`
 
 - `/events`
@@ -16,8 +13,6 @@
 
 - `/events/:eventId`
   - `EventShow`
-   -`RsvpsComponent`
-   -`CommentsComponent`
 
 - `/create`
   - `/events/new`
