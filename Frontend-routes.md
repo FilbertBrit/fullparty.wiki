@@ -10,6 +10,7 @@
 
 - `/events`
   - `EventIndex`
+  - `Dashboard`
 
 - `/events/:eventId`
   - `EventShow`
