@@ -38,12 +38,10 @@ FullParty, a Partiful clone, is a social media application that gives users a pl
 - Add/Remove social links
 - Edit name/username
 
-### 7. Photos (1 day)
-- Users can upload photos to an event to share with all attendees 
+### 7. Production README (1 day)
 
-### 8. Production README (1 day)
-
-### 9. Bonus "Emoji Reaction" (1 day)
+### 8. Bonus "Emoji Reaction" (1 day)
 - Users can react to events and/or comments 
 
-### 10. Bonus (TBD)
+### 9. Bonus Photos (1 day)
+- Users can upload photos to an event to share with all attendees 
