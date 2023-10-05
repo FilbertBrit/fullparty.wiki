@@ -24,7 +24,7 @@ FullParty, a Partiful clone, is a social media application that gives users a pl
 - Location is visible after rsvp 
 
 ### 5. Comments (2 days)
-- Users can comment on events users RSVP to
+- Users can comment on events the user RSVP to
 - Comment state is displayed under event
 - Users can edit their comments
 
