@@ -15,21 +15,27 @@
         id: 11,
         description: "Farewell party",
         location: "TBD",
-        date: "080124",
+        dateTime: "080124::14:00:00",
+        imgUrl:,
+        rsvpList: [],
         authorId: 2
       },
       25: {
         id: 25,
         description: "Birthday party",
         location: "TBD",
-        date: "120123",
+        dateTime: "120123::14:00:00",
+        imgUrl:,
+        rsvpList: [],
         authorId: 2
       },
       30: {
         id: 30,
         description: "New Years party",
         location: "TBD",
-        date: "123123",
+        dateTime: "123123::14:00:00",
+        imgUrl:,
+        rsvpList: [],
         authorId: 1
       }
     },
@@ -45,6 +51,44 @@
            status: 2,
            userId: 2,
            eventId: 30
+        }
+    },
+    comments: {
+        1: {
+           id: 1, 
+           body: "So excited!",
+           authorId: 1,
+           eventId: 11
+        },
+        2: {
+           id: 2, 
+           body: "Party Party!!",
+           authorId: 2,
+           eventId: 30
+        }
+    },
+    socials: {
+        1: {
+           id: 1,
+           userId: 1,
+           platform: "Twitter"
+        },
+        2: {
+           id: 2,
+           userId: 2,
+           platform: "Instagram"
+        }
+    },
+    achievements: {
+        1: {
+           id: 1,
+           userId: 1,
+           title: "Attended 15 parties"
+        },
+        2: {
+           id: 2,
+           userId: 2,
+           title: "Hosted 1 party"
         }
     }
   },
