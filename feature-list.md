@@ -33,10 +33,10 @@ FullParty, a Partiful clone, is a social media application that gives users a pl
 - Users can view mutuals, people who have attended a mutual event
 - Users have a public profile with stickers of achievements, profile photo, a bio, and links to other socials
 - Users will be able to edit their profile
-- Users will be able to Add/Remove Profile photo
-- Users will be able to Add/Remove bio
-- Users will be able to Add/Remove social links
-- Users will be able to Edit name/username
+  - Users will be able to Add/Remove Profile photo
+  - Users will be able to Add/Remove bio
+  - Users will be able to Add/Remove social links
+  - Users will be able to Edit name/username
 
 ### 7. Production README (1 day)
 
