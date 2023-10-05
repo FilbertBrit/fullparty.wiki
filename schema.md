@@ -17,6 +17,7 @@
 - `has_many :rsvps`
 - `has_many :comments`
 - `has_many :socials`
+- `has_many :achievements`
 
 ## `events`
 | column name     |  data type |  details                |   
