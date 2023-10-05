@@ -73,3 +73,12 @@
 |`platform`       |string      |not null, primary key    |  
 
 - `belongs_to :user`
+
+## `achievements`
+| column name     |  data type |  details                |   
+|-----------------|------------|-------------------------|
+|`id`             |bigint      |not null, primary key    |  
+|`user_id`        |bigint      |not null, indexed, foreign key| 
+|`title`          |string      |not null, primary key    |  
+
+- `belongs_to :user`
