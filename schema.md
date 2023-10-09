@@ -75,6 +75,7 @@
 |`handle`         |string      |not null                 |  
 
 - `belongs_to :user`
+- index on `[platform, user_id], unique: true`
 
 ## `achievements`
 | column name     |  data type |  details                |   
