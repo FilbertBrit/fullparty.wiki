@@ -71,7 +71,8 @@
 |-----------------|------------|-------------------------|
 |`id`             |bigint      |not null, primary key    |  
 |`user_id`        |bigint      |not null, indexed, foreign key| 
-|`platform`       |string      |not null, primary key    |  
+|`platform`       |string      |not null                 |  
+|`handle`         |string      |not null                 |  
 
 - `belongs_to :user`
 
