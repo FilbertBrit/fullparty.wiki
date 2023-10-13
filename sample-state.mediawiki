@@ -100,5 +100,5 @@
     login: ["Pin is incorrect"],
     eventForm: ["date is invalid, date cannot be in the past."],
   },
-  session: { currentUserId: 25 }
+  session: { id: 25, phoneNumber: '0000000000', name: 'Frank' }
 }
